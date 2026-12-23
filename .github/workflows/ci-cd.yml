@@ -31,10 +31,10 @@ jobs:
         cache: 'npm'
     - run: npm ci --production
     - run: |
-      mkdir -p dist
-      cp -r node_modules dist/
-      cp *.js package.json dist/
-      tar -czf app.tar.gz dist/
+        mkdir -p dist
+        cp -r node_modules dist/
+        cp *.js package.json dist/
+        tar -czf app.tar.gz dist/
     - uses: actions/upload-artifact@v4
       with:
         name: app-bundle

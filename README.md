@@ -1,6 +1,6 @@
 # CI/CD Testing Demo
 
-![CI/CD Pipeline](https://github.com/mmailliw/cicd-testing/.github/workflows/ci-cd.yml/badge.svg)
+![CI/CD Pipeline](https://github.com/mmailliw/cicd-testing/actions/workflows/ci-cd.yml/badge.svg)
 
 Demonstration of automated testing and building with GitHub actions.
 
